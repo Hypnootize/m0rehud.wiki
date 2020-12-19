@@ -1,6 +1,6 @@
 ## INTRODUCTION
 
-m0rehud scoreboard does not support all aspect ratios by default therefore its need to apply the correct resolution fixes once the HUD is installed.
+m0rehud scoreboard and spectator ui does not support all aspect ratios by default therefore its need to apply the correct resolution fixes once the HUD is installed.
 
 ## PROCESS
 
@@ -15,3 +15,5 @@ m0rehud scoreboard does not support all aspect ratios by default therefore its n
 _(for main/root folder is intended the folder containing resource, scripts but most importantly the info.vdf)_
 
 * Paste the previously copied resource folder here and as the system asks you if you want to replace the files you should select yes!
+
+This process will replace the scoreboard and spectator files to make sure they run properly in your resolution.
