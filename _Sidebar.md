@@ -11,7 +11,7 @@
 * [COLORS](https://github.com/Hypnootize/m0rehud/wiki/Colors)
 * [CHAT](https://github.com/Hypnootize/m0rehud/wiki/Chat)
 * [DAMAGE NUMBERS](https://github.com/Hypnootize/m0rehud/wiki/Damage-Numbers)
-* [MENU BACKGROUND](https://github.com/Hypnootize/Hypnotize-Hud/wiki/Menu-Background)
+* [MENU BACKGROUND](https://github.com/Hypnootize/m0rehud/wiki/Menu-Background)
 
 ## 🔗 [LINKS](https://github.com/Hypnootize/m0rehud/wiki/Links)
 * [DOWNLOAD](https://github.com/Hypnootize/m0rehud/archive/master.zip)
