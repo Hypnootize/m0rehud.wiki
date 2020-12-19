@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/tZsHgRf.png)
 
 ## ⚙️ [SETUP](https://github.com/Hypnootize/m0rehud/wiki/Setup)
-* [INSTALLATION](https://github.com/Hypnootize//wiki/Installation)
+* [INSTALLATION](https://github.com/Hypnootize/m0rehud/wiki/Installation)
 * [RESOLUTION FIXES](https://github.com/Hypnootize/m0rehud/wiki/Resolution-Fixes)
 * [TROUBLESHOOT](https://github.com/Hypnootize/m0rehud/wiki/Troubleshoot)
 
