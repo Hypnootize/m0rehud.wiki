@@ -25,6 +25,9 @@ If the hud is installed correclty your custom folder should look something like 
 
 ![](https://i.imgur.com/KZSMRNq.png)
 
+## SUGGESTIONS
+I suggest using `"tf_hud_target_id_disable_floating_health" "1"` since the floating version is not as consistent and is known to bug every now and then!
+
 ## FIXING THE HUD FOR DIFFERENT RESOLUTIONS
 If your game is running on any aspect ration different than 16:9 checkout the process on how to apply the needed fixes to run the HUD on your specific ratio [HERE](https://github.com/Hypnootize/m0rehud/wiki/Resolution-Fixes)
 
