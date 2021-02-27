@@ -1,6 +1,7 @@
 # CREDITS
 
-* **m0re:** creator of m0rehud
+* **m0re:** Creator of m0rehud
+* **Wiethoofd:** Uber counter
 * **Broesel, Knuckles, Seeker, m0re, Fog, ToonHud, Garm3n:** HUD Crosshairs
 
 # SPECIAL THANKS
