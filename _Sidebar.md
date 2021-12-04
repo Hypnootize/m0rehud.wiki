@@ -18,6 +18,7 @@
 * [SCREENSHOTS](https://imgur.com/a/sxOyM)
 * [HUDS.TF](https://huds.tf/site/s-m0re-Hud)
 * [TEAMFORTRESS.TV](https://www.teamfortress.tv/34115/m0re-hud)
+* [GAMEBANANA](https://gamebanana.com/mods/291596)
 
 ## ❤️ CREDITS
 * [CREDITS](https://github.com/Hypnootize/m0rehud/wiki/Credits)
