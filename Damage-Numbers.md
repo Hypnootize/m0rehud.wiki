@@ -17,7 +17,7 @@ along each one of these commands you can add a value between `0` and `255`
 for example `hud_combattext_red 255; hud_combattext_green 255; hud_combattext_blue 255` will get us white damage numbers
 
 ## STATIC DAMAGE NUMBERS COLOR
-If enabled the color of the static damage numbers _(damage numbers above the health)_ can be changed from `m0rehud\resource\colors.res` and edit the color of `"Last Damage Done"`
+If enabled the color of the static damage numbers _(damage numbers above the health)_ can be changed from `m0rehud\resource\scheme\colors.res` and edit the color of `"Last Damage Done"`
 
 ## HEALING NUMBERS
-The number color for positive damage (for example when you hit an arrow as medic) can be changed from `m0rehud\resource\colors.res` under `"Heal Numbers"`
+The number color for positive damage (for example when you hit an arrow as medic) can be changed from `m0rehud\resource\scheme\colors.res` under `"Heal Numbers"`
