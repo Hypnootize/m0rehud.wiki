@@ -11,5 +11,5 @@ If you happen to need more help you can:
 
 * Contact me on discord @ Hypnotize#3781
 * Leave a message on the [TeamFortress.TV Thread](https://www.teamfortress.tv/34115/m0re-hud)
-* Get help from me or other users in the [Huds.tf public Discord](http://discord.huds.tf)
+* Get help from me or other users in the [HUDS.TF public Discord](http://discord.huds.tf)
 * _Don't add me on steam, I barely go online anymore_
