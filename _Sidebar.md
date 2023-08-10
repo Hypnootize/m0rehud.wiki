@@ -16,7 +16,8 @@
 ## 🔗 [LINKS](https://github.com/Hypnootize/m0rehud/wiki/Links)
 * [DOWNLOAD](https://github.com/Hypnootize/m0rehud/archive/master.zip)
 * [SCREENSHOTS](https://imgur.com/a/sxOyM)
-* [HUDS.TF](https://huds.tf/site/s-m0re-Hud)
+* [COMFIGHUDS](https://comfig.app/huds/page/m0rehud)
+* [TF2HUDS](https://tf2huds.dev/hud/m0re-Hud)
 * [TEAMFORTRESS.TV](https://www.teamfortress.tv/34115/m0re-hud)
 * [GAMEBANANA](https://gamebanana.com/mods/291596)
 
