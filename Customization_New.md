@@ -1,4 +1,5 @@
 # Quick Navigation
+
 * [ASPECT RATIO](https://github.com/Hypnootize/m0rehud/wiki/Customization_New/_edit#aspect-ratio)
 * [COLORS](https://github.com/Hypnootize/m0rehud/wiki/Customization_New#hud-colors)
 * [FONTS](https://github.com/Hypnootize/m0rehud/wiki/Customization_New#hud-fonts)
@@ -6,6 +7,8 @@
 * [SPEEDOMETER](https://github.com/Hypnootize/m0rehud/wiki/Customization_New#speedometer)
 * [CROSSHAIRS](https://github.com/Hypnootize/m0rehud/wiki/Customization_New#crosshairs)
 * [MORE CUSTOMIZATIONS](https://github.com/Hypnootize/m0rehud/wiki/Customization_New#more-customization)
+
+***
 
 # ASPECT RATIO
 Applying the correct aspect ratio settings will make sure that both the scoreboard, specifically the stats at the bottom, and the spectator HUD will stay inbetween the boundries of your screen's aspect ratio.
