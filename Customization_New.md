@@ -92,7 +92,7 @@ If everything was done correctly you should now be able to run the alias in cons
 
 # TARGETID
 
-# 3D MODEL
+# 3D PLAYER MODEL
 
 # SPEEDOMETER
 
