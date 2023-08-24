@@ -70,9 +70,9 @@ First of all add your font file inside `resource/scheme/fonts/fonts_optional`, n
 
 ![](https://i.imgur.com/kJnz94N.png)
 
-First make sure you use a free installation slot, for example `"252"` in this example, then set the path to your custom font, in this case `"font"	"resource/scheme/fonts/fonts_optional/roboto.ttf"` depending on the font type it's extention might be either `.ttf` or `.otf` make sure to double check if you are using the correct one! Last set the font `"name"`, you can check what your font's family name is by right clicking on the font files and selecting the details tab like shown above.
+First make sure you use a free installation slot, `"252"` in this example, then set the path to your custom font, in this case `"font"	"resource/scheme/fonts/fonts_optional/roboto.ttf"` depending on the font type it's extention might be either `.ttf` or `.otf` make sure to double check if you are using the correct one! Last set the font `"name"`, you can check what your font's family name is by right clicking on the font files and selecting the details tab like shown above.
 
-Once the font is installed you can replace the default one by opening `resource/scheme/fonts/fonts_customization/font_custom.res`, inside this file all you want to do it replacing each one of the `"MYFONT"` instaces with your custom font `"name"` you previously set inside `font_paths.res`
+Once the font is installed you can replace m0rehud's default font by opening `resource/scheme/fonts/fonts_customization/font_custom.res`, inside this file all you want to do it replacing each one of the `"MYFONT"` instaces with your custom font `"name"` you previously set inside `font_paths.res`
 
 In my case, with `roboto` it will looks like this:
 ```
@@ -87,6 +87,10 @@ In my case, with `roboto` it will looks like this:
 
 ### 2) Config Alias Addition:
 
+As a last step you can add an alias to quickly enable your custom font, to do so open `m0rehud/cfg/customizations.cfg` and under the `FONT` section
+create a new alias line, I'll keep using `Roboto` for this example so it will look like this
+```
+```
 
 # SPEEDOMETER
 
