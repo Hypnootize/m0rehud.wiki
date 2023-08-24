@@ -97,5 +97,3 @@ If everything was done correctly you should now be able to run the alias in cons
 # SPEEDOMETER
 
 # CROSSHAIRS
-
-# MORE CUSTOMIZATION
