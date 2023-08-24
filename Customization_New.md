@@ -1,15 +1,3 @@
-# Quick Navigation
-
-* [ASPECT RATIO](https://github.com/Hypnootize/m0rehud/wiki/Customization_New/_edit#aspect-ratio)
-* [COLORS](https://github.com/Hypnootize/m0rehud/wiki/Customization_New#hud-colors)
-* [FONTS](https://github.com/Hypnootize/m0rehud/wiki/Customization_New#hud-fonts)
-* [DAMAGE](https://github.com/Hypnootize/m0rehud/wiki/Customization_New#damage-numbers)
-* [SPEEDOMETER](https://github.com/Hypnootize/m0rehud/wiki/Customization_New#speedometer)
-* [CROSSHAIRS](https://github.com/Hypnootize/m0rehud/wiki/Customization_New#crosshairs)
-* [MORE CUSTOMIZATIONS](https://github.com/Hypnootize/m0rehud/wiki/Customization_New#more-customization)
-
-***
-
 # ASPECT RATIO
 Applying the correct aspect ratio settings will make sure that both the scoreboard, specifically the stats at the bottom, and the spectator HUD will stay inbetween the boundries of your screen's aspect ratio.
 
@@ -99,6 +87,12 @@ alias "font_roboto" "font_clear; font_log; echo #base ../resource/scheme/fonts/f
 You can ignore most things in this line and focus on the alias name which should always feature font_ + your fonts name like `"font_roboto"` and same goes for the file path `../resource/scheme/fonts/fonts_customization/fonts_roboto.res`
 
 If everything was done correctly you should now be able to run the alias in console and after a game restart your new custom font should be fully functioning
+
+# HEALTH - AMMO - UBERCHARGE
+
+# TARGETID
+
+# 3D MODEL
 
 # SPEEDOMETER
 
