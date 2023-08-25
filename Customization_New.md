@@ -125,18 +125,48 @@ This last action will most likely result in the uber being missplaced, this is n
 ```
 You want to increase the `ypos` for each of the listed elements by the same amount to ensure everything will stay aligned! Again this might result in some of the listed elements being cut off at the bottom and to get around that you will need to also increase the `"tall"` value of `scripts/layouts/layout_m0re.res` > `"CMainTargetID"`, `"CSpectatorTargetID"` and `"CSecondaryTargetID"` until the whole TargetID is fully visible and working
 
+# PLAYER MODEL
+m0rehud features two different styles of 3D player model, specifically a version where the model faces forward and another where it faces the right side, if you are looking for a different variation you can manually edit it from `resource/ui/hudplayerclass_base.res`.
 
-# 3D PLAYER MODEL
-3D Model positioning and tweaks
+The model can be repositioned by editing the `"xpos"` and `"ypos"` values of `"ClassModelPanel"` as for the rotations and size you are looking to edit these parameters for each one of the TF2 classes:
+```
+"fov"	     ""		// Model Size / Camera Zoom
+"angles_x"   ""		// Forward-Back Rotation
+"angles_y"   ""		// Angle at which the model aims
+"angles_z"   ""		// Left-Right Rotation
+"origin_x"   ""		// Model distance from the camera
+"origin_y"   ""		// Move Left-Right
+"origin_z"   ""		// Move Up-Down
+```
+
+If instead you wish to re-enabled the 2D Player Model (which comes disabled by default) you are looking to edit the `"alpha"` value of `"PlayerStatusClassImage"`, it's normally `"0"` but you can bring it back to `"255"` to re-enabled the model!
 
 # SPEEDOMETER
-Speedometer Positioning and color
+The Speedometer is located in `resource/ui/customizations/speedometer`, depending on which version of it is enabled you are looking to edit either `speedometer_absolute.res` or `speedometer_horizontal.res`.
+
+Positioning wise, `speedometer_horizontal.res` features and anchor element at the start of the file for easy repositioning, use the `xpos` and `ypos` of `"Speed_Anchor"` to move the speedometer around, as for `speedometer_absolute.res` the concept is the same but you are looking to use `"Speedometer"` instead.
+
+The speedometer can also be re-colored by editing the `"DrawColor"` for each one of the elements in the file!
+
+# CHAT
+The chat can be edited from `Resource/UI/BaseChat.res`, it can be moved by editing the `xpos` and `ypos` of the `"HudChat"` element:
+```
+"HudChat"
+{
+	"ControlName"	"EditablePanel"
+	"fieldName"	"HudChat"
+	"visible"	"1"
+	"enabled"	"1"
+	"xpos"		"2"
+	"ypos"		"17"
+	"wide"		"260"
+	"tall"		"120"
+}
+```
+as well as resized by editing it's `"wide"` and `"tall"` values
 
 # CROSSHAIRS
 Multiple crosshairs and how to use the xhair as hitmarker
-
-# CHAT
-Moving chat
 
 # Damage
 Colors for +damage and last damage done, common commands
