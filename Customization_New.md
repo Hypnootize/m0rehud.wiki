@@ -280,3 +280,5 @@ Now in order to make your background show up 100% of the time you will need to a
 	4	"background_upward"
 }
 ```
+
+You should now be able to see the new background in the main menu!
