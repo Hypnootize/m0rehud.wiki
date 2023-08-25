@@ -89,11 +89,57 @@ You can ignore most things in this line and focus on the alias name which should
 If everything was done correctly you should now be able to run the alias in console and after a game restart your new custom font should be fully functioning
 
 # HEALTH - AMMO - UBERCHARGE
+m0rehud offers different customizations regarding the Health, Ammo and Ubercharge elements, it's possible to select the general font size of each element as well as many different health and uber styles, all from the customizations menu!
+
+### POSITIONING
+In order to quickly adjust the positioning of the health, ammo or ubercharge, m0rehud offers a quick and easy system. Inside all: health, ammo and uber dedicated .res files you can find an anchor element:
+```
+Resource/UI/HudPlayerHealth.res > "HealthAnchor"
+Resource/UI/HudAmmoWeapons.res > "AmmoAnchor"
+Resource/UI/HudMedicCharge.res > "UberAnchor"
+```
+By editing each one of these `Anchor` elements `xpos` and `ypos` values you will effectively be able to move the whole Health, Ammo or Uber panel as a whole
+
+Notes: 
+- Depending on the HUD version, you might be looking to use HudPlayerHealth_Base.res and HudMedicCharge_Base.res instead
+- Regarding the health, `"PlayerStatusHealthBonusImage"` is the only element that, sadly, the anchor is not able to move for different reasons, therefore some manual repositioning will be needed!
 
 # TARGETID
+Outside of all the already present customizations regarding the TargetIDs, one edit that is often discussed is the ubercharge percentage size, this is something that hasn't been implemented in the customization menu yet, so if you wish to tweak the size of this element you will need to follow a couple of steps.
+
+First it's needed to increase the size of the font used by the ubercharge percentage, the fonts in question are inside `resource/scheme/fonts_scheme.res` and they are called `"TargetID"` and `"TargetIDSmall"`, with the latter being used for the minmode variant. 
+If the `Medigun Icons` customization is active you will be looking to use `"TargetIDIcons"` and `"TargetIDIconsSmall"` instead!
+
+In order to increase the font size simpy tweak the `"tall"` value for each one of the fonts.
+
+Once the fonts size it's been increased open `Resource/UI/TargetID_Base.res`, depending on how much the font size has been increased there is a good chance the uber percentage is a little cut off, to fix that increase the `"tall"` value of `"TargetDataLabel"` until the uber percentage is fully visible.
+
+This last action will most likely result in the uber being missplaced, this is normal and to fix that you want to move a couple of elements down by editing their `ypos`, in particular:
+```
+"TargetIDBG_Spec_Blue"
+"TargetIDBG_Spec_Red"
+"TargetBGshade"
+"TargetNameLabel"
+"SpectatorGUIHealth"
+```
+You want to increase the `ypos` for each of the listed elements by the same amount to ensure everything will stay aligned! Again this might result in some of the listed elements being cut off at the bottom and to get around that you will need to also increase the `"tall"` value of `scripts/layouts/layout_m0re.res` > `"CMainTargetID"`, `"CSpectatorTargetID"` and `"CSecondaryTargetID"` until the whole TargetID is fully visible and working
+
 
 # 3D PLAYER MODEL
+3D Model positioning and tweaks
 
 # SPEEDOMETER
+Speedometer Positioning and color
 
 # CROSSHAIRS
+Multiple crosshairs and how to use the xhair as hitmarker
+
+# CHAT
+Moving chat
+
+# Damage
+Colors for +damage and last damage done, common commands
+
+# MENU
+Menu Background
+
