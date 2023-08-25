@@ -105,17 +105,29 @@ Notes:
 - Regarding the health, `"PlayerStatusHealthBonusImage"` is the only element that, sadly, the anchor is not able to move for different reasons, therefore some manual repositioning will be needed!
 
 # TARGETID
-Outside of all the already present customizations regarding the TargetIDs, one edit that is often discussed is the ubercharge percentage size, this is something that hasn't been implemented in the customization menu yet, so if you wish to tweak the size of this element you will need to follow a couple of steps.
+Outside of all the already present customizations regarding the TargetIDs, one edit that is often discussed is the ubercharge percentage size, this is something that hasn't been implemented in the customization menu yet, so if you wish to tweak the size of this element you will need to follow three steps:
 
+### Font Size Increase:
 First it's needed to increase the size of the font used by the ubercharge percentage, the fonts in question are inside `resource/scheme/fonts_scheme.res` and they are called `"TargetID"` and `"TargetIDSmall"`, with the latter being used for the minmode variant. 
 
 Note: If the `Medigun Icons` customization is active you will be looking to use `"TargetIDIcons"` and `"TargetIDIconsSmall"` instead!
 
 In order to increase the font size simpy tweak the `"tall"` value for each one of the fonts.
 
-Once the fonts size it's been increased open `Resource/UI/TargetID_Base.res`, depending on how much the font size has been increased there is a good chance the uber percentage is a little cut off, to fix that increase the `"tall"` value of `"TargetDataLabel"` until the uber percentage is fully visible.
+### Uber Percentage Adjustements:
+Once the fonts size it's been increased open `Resource/UI/TargetID_Base.res`, depending on how much the font size has been increased there is a good chance the uber percentage is a little cut off like shown here:
 
-This last action will most likely result in the uber being missplaced, this is normal and to fix that you want to move a couple of elements down by editing their `ypos`, in particular:
+![](https://i.imgur.com/oBX9IuO.png)
+
+To fix that increase the `"tall"` value of `"TargetDataLabel"` until the uber percentage is fully visible.
+
+### TargetID Adjustements
+
+The last action will most likely result in the uber being missplaced, like so:
+
+![](https://i.imgur.com/50usG5X.png)
+
+ this is normal and to fix that you want to move a couple of elements down by editing their `ypos`, in particular:
 ```
 "TargetIDBG_Spec_Blue"
 "TargetIDBG_Spec_Red"
@@ -123,7 +135,11 @@ This last action will most likely result in the uber being missplaced, this is n
 "TargetNameLabel"
 "SpectatorGUIHealth"
 ```
-You want to increase the `ypos` for each of the listed elements by the same amount to ensure everything will stay aligned! Again this might result in some of the listed elements being cut off at the bottom and to get around that you will need to also increase the `"tall"` value of `scripts/layouts/layout_m0re.res` > `"CMainTargetID"`, `"CSpectatorTargetID"` and `"CSecondaryTargetID"` until the whole TargetID is fully visible and working
+You want to increase the `ypos` for each of the listed elements by the same amount to ensure everything will stay aligned! The result should look something like this:
+
+![](https://i.imgur.com/e64ogC4.png )
+
+Again this might or might not result in some of the listed elements being cut off at the bottom and to get around that you will need to also increase the `"tall"` value of `scripts/layouts/layout_m0re.res` > `"CMainTargetID"`, `"CSpectatorTargetID"` and `"CSecondaryTargetID"` until the whole TargetID is fully visible and working
 
 # PLAYER MODEL
 m0rehud features two different styles of 3D player model, specifically a version where the model faces forward and another where it faces the right side, if you are looking for a different variation you can manually edit it from `resource/ui/hudplayerclass_base.res`.
