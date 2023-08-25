@@ -108,7 +108,8 @@ Notes:
 Outside of all the already present customizations regarding the TargetIDs, one edit that is often discussed is the ubercharge percentage size, this is something that hasn't been implemented in the customization menu yet, so if you wish to tweak the size of this element you will need to follow a couple of steps.
 
 First it's needed to increase the size of the font used by the ubercharge percentage, the fonts in question are inside `resource/scheme/fonts_scheme.res` and they are called `"TargetID"` and `"TargetIDSmall"`, with the latter being used for the minmode variant. 
-If the `Medigun Icons` customization is active you will be looking to use `"TargetIDIcons"` and `"TargetIDIconsSmall"` instead!
+
+Note: If the `Medigun Icons` customization is active you will be looking to use `"TargetIDIcons"` and `"TargetIDIconsSmall"` instead!
 
 In order to increase the font size simpy tweak the `"tall"` value for each one of the fonts.
 
