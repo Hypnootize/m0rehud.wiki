@@ -104,6 +104,70 @@ Notes:
 - Depending on the HUD version, you might be looking to use HudPlayerHealth_Base.res and HudMedicCharge_Base.res instead
 - Regarding the health, `"PlayerStatusHealthBonusImage"` is the only element that, sadly, the anchor is not able to move for different reasons, therefore some manual repositioning will be needed!
 
+## Ammo Flashing Animation
+
+![](https://i.imgur.com/L8MwgJp.gif)
+
+The ammo flash animation can be enabled from the `m0rehud/Scripts/HudAnimations_Manifest.txt` file, inside the file simply uncomment, by removing the double `//`, the `"file" "scripts/animations/animations_ammo_flash.txt"` line and then comment the `"file" "scripts/animations/animations_ammo.txt"` line instead to disable the default ammo animation, here is an example of how it should looks before and after:
+
+**BEFORE**
+```
+"HudAnimations_Manifest"
+{
+	"file" "scripts/hudanimations.txt"
+
+	"file" "scripts/animations/animations_health.txt"
+	"file" "scripts/animations/animations_ammo.txt"
+	"file" "scripts/animations/animations_uber.txt"
+	"file" "scripts/animations/animations_misc.txt"
+	"file" "scripts/animations/animations_removed.txt"
+
+	//"file" "scripts/animations/animations_crosshairs.txt"
+	//"file" "scripts/animations/animations_counter.txt"
+	//"file" "scripts/animations/animations_ammo_flash.txt" //comment animations_ammo.txt if active
+
+	"file" "scripts/hudanimations_tf.txt"
+}
+```
+
+**AFTER**
+```
+"HudAnimations_Manifest"
+{
+	"file" "scripts/hudanimations.txt"
+
+	"file" "scripts/animations/animations_health.txt"
+	//"file" "scripts/animations/animations_ammo.txt"
+	"file" "scripts/animations/animations_uber.txt"
+	"file" "scripts/animations/animations_misc.txt"
+	"file" "scripts/animations/animations_removed.txt"
+
+	//"file" "scripts/animations/animations_crosshairs.txt"
+	//"file" "scripts/animations/animations_counter.txt"
+	"file" "scripts/animations/animations_ammo_flash.txt" //comment animations_ammo.txt if active
+
+	"file" "scripts/hudanimations_tf.txt"
+}
+```
+
+## Enemy Ubercharge Counter
+
+![](https://i.imgur.com/rzaaVaQ.gif)
+
+This consists in a counter used to track the enemy medic ubercharge amount, it counts from `0` to `100` in 50 seconds which is roughly the amount of time needed to build a full ubercharge. The counter can be started by opening and closing any of the voice commands menus, which by default are bound to `C` `X` and `Z`
+
+To enabled the uber counter navigate to `m0rehud/Scripts/HudAnimations_Manifest.txt` and uncomment the `"file" "scripts/animations/animations_counter.txt"` by removing the double `//` like so:
+
+**BEFORE**
+```
+//"file" "scripts/animations/animations_counter.txt"
+```
+
+**AFTER**
+```
+"file" "scripts/animations/animations_counter.txt"
+```
+
 # TARGETID
 Outside of all the already present customizations regarding the TargetIDs, one edit that is often discussed is the ubercharge percentage size, this is something that hasn't been implemented in the customization menu yet, so if you wish to tweak the size of this element you will need to follow three steps:
 
