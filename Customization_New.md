@@ -288,13 +288,23 @@ The HUD Crosshair can also be used as a Hitmarker, meaning it will only be visib
 x{CustomCrosshair{fgcolor blank}}
 ```
 
-# Damage
+# DAMAGE
 
-## HOW TO ENABLE DAMAGE NUMBERS
-Open the game console and type in `hud_combattext 1` to activate the damage numbers
+## FLOATING DAMAGE NUMBERS
 
-## DAMAGE NUMBERS COLOR
-The floating damage numbers color can be changed only through TF2 commands, precisely:
+For floating damage is intended the damage numbers that appear above the enemy head
+
+### Floating Damage Style
+
+![](https://i.imgur.com/LNUwLJ7.png)
+
+All the shown styles can be applied directly in the customization menu, as of now m0rehud offers some different damage numbers styles including three different sizes and the possibility to remove the `-` sign for a cleaner look! .
+
+### Floating Damage Color
+
+![](https://i.imgur.com/c4r26vd.png)
+
+m0rehud features 18 different present colors for damage numbers, you can choose the wanted color from the customization menu. If the color shade you are looking for isn't present in the menu you can choose to manually edit the color by using the following commands in console:
 
 `hud_combattext_red`
 
@@ -304,25 +314,41 @@ The floating damage numbers color can be changed only through TF2 commands, prec
 
 along each one of these commands you can add a value between `0` and `255`
 
-for example `hud_combattext_red 255; hud_combattext_green 255; hud_combattext_blue 255` will get us white damage numbers
+for example `hud_combattext_red 255; hud_combattext_green 255; hud_combattext_blue 255` will result in white damage numbers
 
-## STATIC DAMAGE NUMBERS COLOR
-If enabled the color of the static damage numbers _(damage numbers above the health)_ can be changed from `m0rehud\resource\scheme\colors.res` and edit the color of `"Last Damage Done"`
+### Extra Commands
+
+`hud_combattext` can be used to enable and disable the floating damage numbers
+
+`hud_combattext_batching` when set to `1` stacks up the damage done in a certain window, very useful for classes like pyro where instead of showing many damage values it will only show the sum of all the damage done in a set time frame
+
+`hud_combattext_batching_window` can be used to control the time frame in which `hud_combattext_batching` is active, can go from `0.1` to `2` seconds
+
+## STATIC DAMAGE NUMBERS
+
+![](https://i.imgur.com/WqLTFx4.png)
+
+Also known as Last Damage Done, is an extra display of the damage done that can be used along side the floating numbers. As shown in the picture, a couple of different styles can be selected which will display the damage above the health, ammo, or in the center of the screen.
+
+When enabled the color of the static damage numbers can be changed from `m0rehud/Resource/Scheme/Colors_Scheme.res` and edit the color of `"Last Damage Done"`
 
 ## HEALING NUMBERS
-The number color for positive damage (for example when you hit an arrow as medic) can be changed from `m0rehud\resource\scheme\colors.res` under `"Heal Numbers"`
 
+![](https://i.imgur.com/xrhRwhp.png)
+
+This is the positive damage that, for, example, appears when an arrow is hit on a teammate as medic. It uses the same font as the normal damage numbers and it will be green by default, if you wish to change it's color you can do so by editing the color of `"Heal Numbers"` inside `m0rehud/Resource/Scheme/Colors_Scheme.res`
 
 # MENU
 ## HOW TO USE CUSTOM BACKGROUNDS
 
+If you wish to change the default background with a custom one here are the main needed steps:
+
 * Convert the image you want to use as background into a .vtf (if you don't know how to do this checkout this quick [GUIDE](https://steamcommunity.com/sharedfiles/filedetails/?id=626439672))
 * Make two copies of the .vtf and call them `background_upward` and `background_upward_widescreen`
-* Navigate to the m0rehud root folder and from there create a new folder called `materials` if you don't have one already
-* Open the `materials` folder and inside it create a new one called `console`
-* Paste your `background_upward` and `background_upward_widescreen` vtfs inside the console folder
+* Navigate to the `m0rehud/materials` folder and inside it create a new one called `console`
+* Paste your `background_upward` and `background_upward_widescreen` vtfs inside the `console` folder
 
-Now in order to make your background show up 100% of the time you will need to add one more file called `chapterbackgrounds.txt` which has the power of tweaking the tf2 background rotation to ensure your background will always be visible, to do so:
+Now in order to make your background show up 100% of the time you will need to add one more file called `chapterbackgrounds.txt` which has the power of tweaking the TF2 background rotation to ensure your background will always be visible, to do so:
 
 * Navigate to `m0rehud/scripts`
 * Inside `scripts` create a new text (.txt) file called `chapterbackgrounds`
