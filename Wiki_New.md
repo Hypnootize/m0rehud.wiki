@@ -1,19 +1,29 @@
+![](https://i.imgur.com/HFgjCJT.png)
+
+# WELCOME TO THE M0REHUD WIKI!
+Here you can find some extra information about the HUD and it's customizations, use the side bar to navigate through the wiki pages!
+
+## BEFORE YOU START
+Before making any edit to the HUD make sure to get a proper text editor to prevent any problem while editing the `.res` files! I highly suggest the use of [Notepad++](https://notepad-plus-plus.org/downloads) or [VSCode](https://code.visualstudio.com)
+
+## CONTACTS
+If you happen to need more help you can:
+
+* Contact me on discord @ Hypnotize#3781
+* Leave a message on the [TeamFortress.TV Thread](https://www.teamfortress.tv/34115/m0re-hud)
+* Get help from me or other users in the [HUDS.TF public Discord](https://discord.com/invite/Hz3Q4Z8)
+* _Don't add me on steam, I barely go online anymore_
+
+
+
+
+
+
 # INSTALLATION
-
-
-
 
 # TROUBLESHOOTING
 
-
-
-# BEFORE YOU START
-
-
-
 # CUSTOMIZATIONS
-
-
 
 
 # ASPECT RATIO
