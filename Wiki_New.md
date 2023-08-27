@@ -25,7 +25,7 @@ First choose which version you would like to download, you can choose between tw
 
 `Classic m0rehud:` A version aimed to keep the HUD as close as it's original form as possible, doesn't feature any extra customizations or editing, it's basically an updated 2011 m0rehud
 
-You can find a download here for the [LATEST VERSION]() and [CLASSIC VERSION]()
+You can find a download here for the [LATEST VERSION](https://github.com/Hypnootize/m0rehud/archive/refs/heads/master.zip) and [CLASSIC VERSION](https://github.com/Hypnootize/m0rehud/archive/refs/heads/classic.zip)
 
 ## EXTRACTIN AND INSTALLING THE HUD
 The HUD archive `m0rehud-master.zip` can be extracted with any extraction software such as [7Zip](https://www.7-zip.org/download.html) or [WinRar](https://www.win-rar.com) Once the HUD is extracted we should have our `m0rehud-master` folder ready to install.
