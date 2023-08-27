@@ -6,6 +6,8 @@ Here you can find some extra information about the HUD and it's customizations, 
 ## BEFORE YOU START
 Before making any edit to the HUD make sure to get a proper text editor to prevent any problem while editing the `.res` files! I highly suggest the use of [Notepad++](https://notepad-plus-plus.org/downloads) or [VSCode](https://code.visualstudio.com)
 
+This isn't directly mentioned in the wiki pages but when working on a certain HUD element you can reload the HUD by using the `hud_reloadscheme` in console, this will work for most HUD elements short of scheme files, which can't be reloaded without a game restart, and menu files which instead can be reloaded by using the `toggle mat_aaquality` command.
+
 ## CONTACTS
 If you happen to need further help you can:
 
