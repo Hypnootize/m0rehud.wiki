@@ -7,23 +7,71 @@ Here you can find some extra information about the HUD and it's customizations, 
 Before making any edit to the HUD make sure to get a proper text editor to prevent any problem while editing the `.res` files! I highly suggest the use of [Notepad++](https://notepad-plus-plus.org/downloads) or [VSCode](https://code.visualstudio.com)
 
 ## CONTACTS
-If you happen to need more help you can:
+If you happen to need further help you can:
 
 * Contact me on discord @ Hypnotize#3781
 * Leave a message on the [TeamFortress.TV Thread](https://www.teamfortress.tv/34115/m0re-hud)
 * Get help from me or other users in the [HUDS.TF public Discord](https://discord.com/invite/Hz3Q4Z8)
 * _Don't add me on steam, I barely go online anymore_
 
-
-
-
-
-
 # INSTALLATION
 
-# TROUBLESHOOTING
+## HUD DOWNLOAD
+In order to download m0rehud from GitHub click the `<> Code` button to go back to the main repository page then click the green `Code` button and select `Download ZIP`
+
+Alternatively a direct HUD download can be found [HERE](https://github.com/Hypnootize/m0rehud/archive/master.zip)
+
+## EXTRACTIN AND INSTALLING THE HUD
+The HUD archive `m0rehud-master.zip` can be extracted with any extraction software such as [7Zip](https://www.7-zip.org/download.html) or [WinRar](https://www.win-rar.com) Once the HUD is extracted we should have our `m0rehud-master` folder ready to install.
+
+Now open Steam and right click on `TF2 > Properties > Installed Files > Browse` then open `tf > custom` (if the `custom` folder is missing you can simply create one), and paste the `m0rehud-master` folder inside
+
+If the HUD is installed correclty your custom folder should look something like this:
+
+![](https://i.imgur.com/kypCqhn.png)
+
+The first time TF2 is lauched after installing the HUD you will be presented with a one time message asking you to choose your game resolution. If the game fails to apply the choosen settings make sure to check the troubleshooting steps!
+
+## INSTALLATION TROUBLESHOOT
+If you ran into any problem while installing the HUD, or using the customizations menu, check out the [TROUBLESHOOT](https://github.com/Hypnootize/m0rehud/wiki/Troubleshoot) section to see the fixes for the most common problems!
+
+# TROUBLESHOOT
+Quick list of issues and solutions to the most common problems during HUD installation and usage.
+
+## INSTALLATION
+* **The HUD still shows as default after the installation:**
+
+   - Make sure you move the HUD folder to the correct path `C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\custom\m0rehud-master` and inside the `m0rehud-master` you want to have: 
+
+     - `cfg`
+     - `materials` 
+     - `resource` 
+     - `scripts` 
+     - `sound`
+     - `info.vdf`
+
+   - Make especially sure the resource,scripts and info.vdf are present, if any of these folders is missing consider re-downloading the HUD as the HUD might be corrupted
+
+   - Make sure you are installing the HUD in the same drive as TF2 is installed, to avoid installing the HUD in the wrong drive browse the game files directly from steam by opening `Steam > TF2 > Properties > Installed Files > Browse` then open `tf > custom`
+
+* **The HUD looks different than whats shown in the screenshots:**
+
+  - Make sure you don't have multiple HUDs inside the custom folder.
+  - If no other HUD is present then it might be caused by another MOD inside custom using the same files featured inside the HUD.
+
+## CUSTOMIZATIONS AND RESOLUTIONS MENUS
+
+If the game fails to apply the choosen settings inside the customization menu, or for example the resolution menu doesn't go away after clicking continue, then it's likely that your custom folder features another MOD that makes also use of the `valve.rc` file
+
+To get around that simply add these two lines to your `autoexec.cfg`
+
+```
+exec m0re_customizations.cfg
+exec m0re_crosshairs.cfg
+```
 
 # CUSTOMIZATIONS
+
 
 
 # ASPECT RATIO
