@@ -1,5 +1,3 @@
-# CREDITS
-
 * **m0re:** creator of m0rehud
 * **JarateKing:** discovered the base-logging system used to make the customizations menu work
 * **Peaches:** also very knowledgeable and helpful on base-logging as well as many other things
