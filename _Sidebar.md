@@ -18,7 +18,7 @@
 * [CHAT](https://github.com/Hypnootize/m0rehud/wiki/CHAT)
 * [MENU BACKGROUND](https://github.com/Hypnootize/m0rehud/wiki/MENU-BACKGROUND)
 
-## 🔗 LINKS
+## 🔗 [LINKS](https://github.com/Hypnootize/m0rehud/wiki/LINKS)
 * [DOWNLOAD](https://github.com/Hypnootize/m0rehud/archive/master.zip)
 * [SCREENSHOTS](https://imgur.com/a/sxOyM)
 * [COMFIGHUDS](https://comfig.app/huds/page/m0rehud)
