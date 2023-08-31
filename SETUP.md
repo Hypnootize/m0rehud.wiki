@@ -1,2 +1,2 @@
-* [INSTALLATION](https://github.com/Hypnootize/m0rehud/wiki/Installation)
-* [TROUBLESHOOT](https://github.com/Hypnootize/m0rehud/wiki/Troubleshoot)
+* [INSTALLATION](https://github.com/Hypnootize/m0rehud/wiki/HUD-INSTALLATION)
+* [TROUBLESHOOT](https://github.com/Hypnootize/m0rehud/wiki/TROUBLESHOOTING)
