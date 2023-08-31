@@ -4,8 +4,7 @@
 * [INSTALLATION](https://github.com/Hypnootize/m0rehud/wiki/Installation)
 * [TROUBLESHOOT](https://github.com/Hypnootize/m0rehud/wiki/Troubleshoot)
 
-## 🔧 [CUSTOMIZATION](https://github.com/Hypnootize/m0rehud/wiki/Customization)
-* [CUSTOMIZATIONS](https://github.com/Hypnootize/m0rehud/wiki/Customizations)
+## 🔧 [CUSTOMIZATION](https://github.com/Hypnootize/m0rehud/wiki/CUSTOMIZATIONS)
 * [CROSSHAIRS](https://github.com/Hypnootize/m0rehud/wiki/Crosshairs)
 * [COLORS](https://github.com/Hypnootize/m0rehud/wiki/Colors)
 * [CHAT](https://github.com/Hypnootize/m0rehud/wiki/Chat)
