@@ -4,7 +4,7 @@
 * [INSTALLATION](https://github.com/Hypnootize/m0rehud/wiki/Installation)
 * [TROUBLESHOOT](https://github.com/Hypnootize/m0rehud/wiki/Troubleshoot)
 
-## 🔧 [CUSTOMIZATION](https://github.com/Hypnootize/m0rehud/wiki/CUSTOMIZATIONS)
+## ✏ [CUSTOMIZATION](https://github.com/Hypnootize/m0rehud/wiki/CUSTOMIZATIONS)
 * [ASPECT RATIO]()
 * [COLORS]()
 * [FONTS]()
