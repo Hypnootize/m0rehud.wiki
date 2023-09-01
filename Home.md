@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/HVyxIC3.png)
 
 # WELCOME TO THE M0REHUD WIKI!
-Here you can find some extra information about the HUD and it's customizations, use the side bar to navigate through the wiki pages!
+Here you can find some extra information about the HUD and its customizations, use the side bar to navigate through the wiki pages!
 
 ## BEFORE YOU START
 Before making any edit to the HUD make sure to get a proper text editor to prevent any problem while editing the `.res` files! I highly suggest the use of [Notepad++](https://notepad-plus-plus.org/downloads) or [VSCode](https://code.visualstudio.com)
