@@ -3,7 +3,7 @@ First choose which version you would like to download, you can choose between tw
 
 `Normal m0rehud:` This is the latest version of m0rehud, it features an integrated customization system as well as the integrated minmode version, it also features a lot of upgrades and fixes all around the HUD
 
-`Classic m0rehud:` A version aimed to keep the HUD as close as it's original form as possible, doesn't feature any extra customizations or editing, it's basically an updated 2011 m0rehud
+`Classic m0rehud:` A version aimed to keep the HUD as close as its original form as possible, doesn't feature any extra customizations or editing, it's basically an updated 2011 m0rehud
 
 You can find a download here for the [LATEST VERSION](https://github.com/Hypnootize/m0rehud/archive/refs/heads/master.zip) and [CLASSIC VERSION](https://github.com/Hypnootize/m0rehud/archive/refs/heads/classic.zip)
 
