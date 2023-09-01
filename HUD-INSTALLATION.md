@@ -7,7 +7,7 @@ First choose which version you would like to download, you can choose between tw
 
 You can find a download here for the [LATEST VERSION](https://github.com/Hypnootize/m0rehud/archive/refs/heads/master.zip) and [CLASSIC VERSION](https://github.com/Hypnootize/m0rehud/archive/refs/heads/classic.zip)
 
-## EXTRACTIN AND INSTALLING THE HUD
+## EXTRACTING AND INSTALLING THE HUD
 The HUD archive `m0rehud-master.zip` can be extracted with any extraction software such as [7Zip](https://www.7-zip.org/download.html) or [WinRar](https://www.win-rar.com) Once the HUD is extracted we should have our `m0rehud-master` folder ready to install.
 
 Now open Steam and right click on `TF2 > Properties > Installed Files > Browse` then open `tf > custom` (if the `custom` folder is missing you can simply create one), and paste the `m0rehud-master` folder inside
