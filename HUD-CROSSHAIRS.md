@@ -15,11 +15,11 @@ If you wish to have the HUD crosshair change it's color when you hit an enemy yo
 
 BEFORE:
 ```
-//"file" "scripts/animations/animations_crosshairs.txt"
+//"file" "scripts/animations/hudanimations_crosshairs.txt"
 ```
 AFTER
 ```
-"file" "scripts/animations/animations_crosshairs.txt"
+"file" "scripts/animations/hudanimations_crosshairs.txt"
 ```
 
 By default the HUD Crosshair will flash to a red color, to change that you can edit the RGBA value of `"Crosshair Flash"` inside `m0rehud/resource/scheme/colors_scheme.res`
