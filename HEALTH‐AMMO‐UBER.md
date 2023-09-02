@@ -25,15 +25,15 @@ The ammo flash animation can be enabled from the `m0rehud/Scripts/HudAnimations_
 {
 	"file" "scripts/hudanimations.txt"
 
-	"file" "scripts/animations/animations_health.txt"
-	"file" "scripts/animations/animations_ammo.txt"
-	"file" "scripts/animations/animations_uber.txt"
-	"file" "scripts/animations/animations_misc.txt"
-	"file" "scripts/animations/animations_removed.txt"
+	"file" "scripts/animations/hudanimations_health.txt"
+	"file" "scripts/animations/hudanimations_ammo.txt"
+	"file" "scripts/animations/hudanimations_uber.txt"
+	"file" "scripts/animations/hudanimations_misc.txt"
+	"file" "scripts/animations/hudanimations_removed.txt"
 
-	//"file" "scripts/animations/animations_crosshairs.txt"
-	//"file" "scripts/animations/animations_counter.txt"
-	//"file" "scripts/animations/animations_ammo_flash.txt" //comment animations_ammo.txt if active
+	//"file" "scripts/animations/hudanimations_crosshairs.txt"
+	//"file" "scripts/animations/hudanimations_counter.txt"
+	//"file" "scripts/animations/hudanimations_ammo_flash.txt" //comment animations_ammo.txt if active
 
 	"file" "scripts/hudanimations_tf.txt"
 }
@@ -45,15 +45,15 @@ The ammo flash animation can be enabled from the `m0rehud/Scripts/HudAnimations_
 {
 	"file" "scripts/hudanimations.txt"
 
-	"file" "scripts/animations/animations_health.txt"
-	//"file" "scripts/animations/animations_ammo.txt"
-	"file" "scripts/animations/animations_uber.txt"
-	"file" "scripts/animations/animations_misc.txt"
-	"file" "scripts/animations/animations_removed.txt"
+	"file" "scripts/animations/hudanimations_health.txt"
+	//"file" "scripts/animations/hudanimations_ammo.txt"
+	"file" "scripts/animations/hudanimations_uber.txt"
+	"file" "scripts/animations/hudanimations_misc.txt"
+	"file" "scripts/animations/hudanimations_removed.txt"
 
-	//"file" "scripts/animations/animations_crosshairs.txt"
-	//"file" "scripts/animations/animations_counter.txt"
-	"file" "scripts/animations/animations_ammo_flash.txt" //comment animations_ammo.txt if active
+	//"file" "scripts/animations/hudanimations_crosshairs.txt"
+	//"file" "scripts/animations/hudanimations_counter.txt"
+	"file" "scripts/animations/hudanimations_ammo_flash.txt" //comment animations_ammo.txt if active
 
 	"file" "scripts/hudanimations_tf.txt"
 }
@@ -69,10 +69,10 @@ To enabled the uber counter navigate to `m0rehud/Scripts/HudAnimations_Manifest.
 
 **BEFORE**
 ```
-//"file" "scripts/animations/animations_counter.txt"
+//"file" "scripts/animations/hudanimations_counter.txt"
 ```
 
 **AFTER**
 ```
-"file" "scripts/animations/animations_counter.txt"
+"file" "scripts/animations/hudanimations_counter.txt"
 ```
