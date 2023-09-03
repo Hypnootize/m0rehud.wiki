@@ -1,4 +1,4 @@
-The HUD features different color presets that can be applied from the customization menu, the choosen theme color will be applied in every area where the HUD features an accent color such as menu buttons, health buffs, full ubercharge and more!
+The HUD features different color presets that can be applied from the customization menu, the chosen theme color will be applied in every area where the HUD features an accent color such as menu buttons, health buffs, full ubercharge and more!
 
 In the menu you can choose to apply the colors to either the shadows or the numbers directly. Here is an example of both with the blue theme:
 
