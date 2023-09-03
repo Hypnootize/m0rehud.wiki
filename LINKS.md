@@ -1,6 +1,6 @@
 * [DOWNLOAD](https://github.com/Hypnootize/m0rehud/archive/master.zip)
 * [SCREENSHOTS](https://imgur.com/a/sxOyM)
-* [COMFIGHUDS](https://comfig.app/huds/page/m0rehud)
+* [COMFIG HUDS](https://comfig.app/huds/page/m0rehud)
 * [TF2HUDS](https://tf2huds.dev/hud/m0re-Hud)
 * [TEAMFORTRESS.TV](https://www.teamfortress.tv/34115/m0re-hud)
 * [GAMEBANANA](https://gamebanana.com/mods/291596)
