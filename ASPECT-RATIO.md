@@ -21,6 +21,6 @@ Inside `spectatortournament_custom` you will fine two lines:
 
 `"team1_player_base_offset_x"` used to move the blue team players in the left side
 
-`"team2_player_base_offset_x"` used to move the red team players in the right side. 
+`"team2_player_base_offset_x"` used to move the red team players in the right side
 
 Adjust the values until the class icon on both sides touches the edge of your screen.
