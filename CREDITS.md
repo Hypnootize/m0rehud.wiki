@@ -12,7 +12,7 @@
 For maintaining m0rehud before I started to:
 * Zimmy
 * Gunblade
-* NinjaDC 
+* NinjaDC
 * Zen
 
 #
