@@ -17,4 +17,4 @@ For maintaining m0rehud before I started to:
 
 #
 
-_I'm very messy when it comes to keeping track of chagnes, if you should be in this list and you aren't I apologize and feel free to contact me so I can add you!_
+_I'm very messy when it comes to keeping track of changes, if you should be in this list and you aren't I apologize and feel free to contact me so I can add you!_
