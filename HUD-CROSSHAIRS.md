@@ -11,7 +11,7 @@ Inside `m0rehud/Scripts/Crosshairs/HudCrosshairs_Base.res` you can find two cros
 The extra crosshair can be enabled by setting it's `"visible"` value to `"1"`, while the style can be changed by editing the `"labelText"` (you can see which values you can use from the screenshot above) and the size by editing the `"font"` value, the size goes from `10` to `32` but only takes even numbers!
 
 ### Flashing on Hit
-If you wish to have the HUD crosshair change it's color when you hit an enemy you can do so from `scripts/hudanimations_manifes`, in this file uncomment, by removing the double `//`, the `"file" "scripts/animations/animations_crosshairs.txt"` line, like so:
+If you wish to have the HUD crosshair change it's color when you hit an enemy you can do so from `scripts/hudanimations_manifest.txt`, in this file uncomment, by removing the double `//`, the `"file" "scripts/animations/hudanimations_crosshairs.txt"` line, like so:
 
 BEFORE:
 ```
