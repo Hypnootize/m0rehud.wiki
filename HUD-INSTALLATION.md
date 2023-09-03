@@ -12,11 +12,11 @@ The HUD archive `m0rehud-master.zip` can be extracted with any extraction softwa
 
 Now open Steam and right click on `TF2 > Properties > Installed Files > Browse` then open `tf > custom` (if the `custom` folder is missing you can simply create one), and paste the `m0rehud-master` folder inside
 
-If the HUD is installed correclty your custom folder should look something like this:
+If the HUD is installed correctly your custom folder should look something like this:
 
 ![](https://i.imgur.com/kypCqhn.png)
 
-The first time TF2 is lauched after installing the HUD you will be presented with a one time message asking you to choose your game resolution. If the game fails to apply the choosen settings make sure to check the troubleshooting steps!
+The first time TF2 is launched after installing the HUD you will be presented with a one time message asking you to choose your game resolution. If the game fails to apply the chosen settings make sure to check the troubleshooting steps!
 
 ## INSTALLATION TROUBLESHOOT
 If you ran into any problem while installing the HUD, or using the customizations menu, check out the [TROUBLESHOOT](https://github.com/Hypnootize/m0rehud/wiki/Troubleshoot) section to see the fixes for the most common problems!
