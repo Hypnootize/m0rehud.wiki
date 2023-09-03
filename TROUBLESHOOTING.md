@@ -3,12 +3,12 @@ Quick list of issues and solutions to the most common problems during HUD instal
 ## INSTALLATION
 * **The HUD still shows as default after the installation:**
 
-   - Make sure you move the HUD folder to the correct path `C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\custom\m0rehud-master` and inside the `m0rehud-master` you want to have: 
+   - Make sure you move the HUD folder to the correct path `C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\custom\m0rehud-master` and inside the `m0rehud-master` you want to have:
 
      - `cfg`
-     - `materials` 
-     - `resource` 
-     - `scripts` 
+     - `materials`
+     - `resource`
+     - `scripts`
      - `sound`
      - `info.vdf`
 
@@ -23,7 +23,7 @@ Quick list of issues and solutions to the most common problems during HUD instal
 
 ## CUSTOMIZATIONS AND RESOLUTIONS MENUS
 
-If the game fails to apply the choosen settings inside the customization menu, or for example the resolution menu doesn't go away after clicking continue, then it's likely that your custom folder features another MOD that makes also use of the `valve.rc` file
+If the game fails to apply the chosen settings inside the customization menu, or for example the resolution menu doesn't go away after clicking continue, then it's likely that your custom folder features another MOD that makes also use of the `valve.rc` file
 
 To get around that simply add these two lines to your `autoexec.cfg`
 
