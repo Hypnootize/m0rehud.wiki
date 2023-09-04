@@ -13,5 +13,6 @@ If you happen to need further help you can:
 
 * Contact me on discord @ Hypnotize#3781
 * Leave a message on the [TeamFortress.TV Thread](https://www.teamfortress.tv/34115/m0re-hud)
+* Open an [Issue](https://github.com/Hypnootize/m0rehud/issues) here on GitHub
 * Get help from me or other users in the [HUDS.TF public Discord](https://discord.com/invite/Hz3Q4Z8)
 * _Don't add me on steam, I barely go online anymore_
