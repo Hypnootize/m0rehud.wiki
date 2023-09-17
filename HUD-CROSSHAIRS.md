@@ -25,9 +25,6 @@ AFTER
 By default the HUD Crosshair will flash to a red color, to change that you can edit the RGBA value of `"Crosshair Flash"` inside `m0rehud/resource/scheme/colors_scheme.res`
 
 ### Using the HUD Crosshair as Hitmarker
-The HUD Crosshair can also be used as a Hitmarker, meaning it will only be visible when you hit an enemy, to achieve that first follow the `Flashing on Hit` guide above, once the flash on hit is active navigate to `m0rehud/Scripts/Crosshairs/HudCrosshairs_Color.res` and edit the file like shown:
+The HUD Crosshair can also be used as a Hitmarker, meaning it will only be visible when you hit an enemy, to achieve that first follow the `Flashing on Hit` guide above, once the flash on hit is active navigate simply set the crosshair color to be fully transparent by editing the `"Crosshair"` alias inside `m0rehud/resource/scheme/colors_scheme.res` to `"0 0 0 0"`
 
-```
-// #base "../../cfg/m0re_hudcrosshair_color.txt"
-x{CustomCrosshair{fgcolor blank}}
-```
+By doing so the crosshair will normally be blank, as the `"Crosshair"` alias uses an invisible color, and when an enemy is hit it will display `"Crosshair Flash"` color effectively making it work as a hitmarker
