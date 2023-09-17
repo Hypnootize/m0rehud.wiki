@@ -13,6 +13,7 @@
 * [TARGETID](https://github.com/Hypnootize/m0rehud/wiki/TARGETID)
 * [PLAYER MODEL](https://github.com/Hypnootize/m0rehud/wiki/PLAYER-MODEL)
 * [HUD CROSSHAIRS](https://github.com/Hypnootize/m0rehud/wiki/HUD-CROSSHAIRS)
+* [SNIPER SCOPE](https://github.com/Hypnootize/m0rehud/wiki/SNIPER-SCOPE)
 * [SPEEDOMETER](https://github.com/Hypnootize/m0rehud/wiki/SPEEDOMETER)
 * [TRANSPARENT VIEWMODELS](https://github.com/Hypnootize/m0rehud/wiki/TRANSPARENT-VIEWMODELS)
 * [CHAT](https://github.com/Hypnootize/m0rehud/wiki/CHAT)
