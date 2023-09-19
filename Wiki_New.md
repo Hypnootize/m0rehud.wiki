@@ -177,18 +177,21 @@ In my case, with `roboto` it will looks like this:
 
 You might also want to rename the file name to feature your font name, for example `font_roboto.res` instead of `font_custom.res`, this is not a needed step but it will keep everything cleaner if more fonts were to be added in the future!
 
-### 2) Config Alias Addition:
+### 2) Set the font as active:
 
-As a last step you can add an alias to quickly enable your custom font, to do so open `m0rehud/cfg/customizations.cfg` and under the `FONT` section
-create a new alias line, I'll keep using `Roboto` for this example so it will look like this:
+Now that the font is installed it's time to set it as the active font:
+
+navigate to `m0rehud/cfg/customizations.cfg` and under the `FONT` section create a new alias line, I'll keep using `Roboto` for this example so it will look like this:
 
 ```
-alias "font_roboto" "font_clear; font_log; echo #base ../resource/scheme/fonts/fonts_customization/fonts_roboto.res; console_unlog"
+alias "font_roboto" "font_clear; font_log; echo #base ../resource/scheme/fonts/fonts_customization/fonts_custom.res; console_unlog"
 ```
 
-You can ignore most things in this line and focus on the alias name which should always feature font_ + your fonts name like `"font_roboto"` and same goes for the file path `../resource/scheme/fonts/fonts_customization/fonts_roboto.res`
+You can ignore most things in this line and focus on the alias name which ideally should feature font_ + your font name, like `"font_roboto"`.
 
-If everything was done correctly you should now be able to run the alias in console and after a game restart your new custom font should be fully functioning
+_Note: if you edited the file name to be different from `fonts_custom.res`, like mentioned before, make sure to also update the #base path to feature the new name!_
+
+If everything was done correctly you should now be able to run the alias in console, for example `font_roboto`, and after a game restart your new custom font should be fully functioning
 
 # HEALTH - AMMO - UBERCHARGE
 m0rehud offers different customizations regarding the Health, Ammo and Ubercharge elements, it's possible to select the general font size of each element as well as many different health and uber styles, all from the customizations menu!
