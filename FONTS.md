@@ -30,3 +30,16 @@ In my case, with `roboto` it will looks like this:
 ```
 
 You might also want to rename the file name to feature your font name, for example `font_roboto.res` instead of `font_custom.res`, this is not a needed step but it will keep everything cleaner if more fonts were to be added in the future!
+
+### 2) Config Alias Addition:
+
+As a last step you can add an alias to quickly enable your custom font, to do so open `m0rehud/cfg/customizations.cfg` and under the `FONT` section
+create a new alias line, I'll keep using `Roboto` for this example so it will look like this:
+
+```
+alias "font_roboto" "font_clear; font_log; echo #base ../resource/scheme/fonts/fonts_customization/fonts_roboto.res; console_unlog"
+```
+
+You can ignore most things in this line and focus on the alias name which should always feature font_ + your fonts name like `"font_roboto"` and same goes for the file path `../resource/scheme/fonts/fonts_customization/fonts_roboto.res`
+
+If everything was done correctly you should now be able to run the alias in console and after a game restart your new custom font should be fully functioning
