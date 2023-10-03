@@ -36,4 +36,4 @@ exec m0re_crosshairs.cfg
 
 ### STRANGE MUMBLE OVERLAY LOOK
 
-This is caused by `mat_aaquality`, the HUD uses this command in order to reload the main menu after a resolution in picked on first launch, when the value is changed, as a side effect, it might change the look of certain overlays like the mumble one, to fix this problem simply run `mat_aaquality 0` in console or if it's already present in your config a game reload is all that's needed to fix the problem.
+This is caused by `mat_aaquality`, the HUD uses this command in order to reload the main menu after a resolution in picked on first launch, when the value is changed, as a side effect, it might change the look of certain overlays like the mumble one. To fix this problem simply run `mat_aaquality 0` in console or if it's already present in your config a game reload is all that's needed to fix the problem.
