@@ -20,4 +20,4 @@ If you are looking for more information about the featured customizations, you c
 * [TRANSPARENT VIEWMODELS](https://github.com/Hypnootize/m0rehud/wiki/TRANSPARENT-VIEWMODELS)
 * [CHAT](https://github.com/Hypnootize/m0rehud/wiki/CHAT)
 * [LOADING SCREEN](https://github.com/Hypnootize/m0rehud/wiki/LOADING-SCREEN)
-* [MENU BACKGROUND](https://github.com/Hypnootize/m0rehud/wiki/MENU-BACKGROUND)
+* [MENU BACKGROUND](https://github.com/Hypnootize/m0rehud/wiki/MAIN-MENU)
