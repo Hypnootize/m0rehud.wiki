@@ -17,6 +17,7 @@
 * [SPEEDOMETER](https://github.com/Hypnootize/m0rehud/wiki/SPEEDOMETER)
 * [TRANSPARENT VIEWMODELS](https://github.com/Hypnootize/m0rehud/wiki/TRANSPARENT-VIEWMODELS)
 * [CHAT](https://github.com/Hypnootize/m0rehud/wiki/CHAT)
+* [LOADING SCREEN](https://github.com/Hypnootize/m0rehud/wiki/LOADING-SCREEN)
 * [MENU BACKGROUND](https://github.com/Hypnootize/m0rehud/wiki/MENU-BACKGROUND)
 
 ## 🔗 [LINKS](https://github.com/Hypnootize/m0rehud/wiki/LINKS)
