@@ -18,7 +18,7 @@
 * [TRANSPARENT VIEWMODELS](https://github.com/Hypnootize/m0rehud/wiki/TRANSPARENT-VIEWMODELS)
 * [CHAT](https://github.com/Hypnootize/m0rehud/wiki/CHAT)
 * [LOADING SCREEN](https://github.com/Hypnootize/m0rehud/wiki/LOADING-SCREEN)
-* [MENU BACKGROUND](https://github.com/Hypnootize/m0rehud/wiki/MAIN-MENU)
+* [MAIN MENU](https://github.com/Hypnootize/m0rehud/wiki/MAIN-MENU)
 
 ## 🔗 [LINKS](https://github.com/Hypnootize/m0rehud/wiki/LINKS)
 * [DOWNLOAD](https://github.com/Hypnootize/m0rehud/archive/master.zip)
