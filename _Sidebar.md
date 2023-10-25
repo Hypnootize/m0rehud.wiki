@@ -12,6 +12,7 @@
 * [DAMAGE](https://github.com/Hypnootize/m0rehud/wiki/DAMAGE)
 * [TARGETID](https://github.com/Hypnootize/m0rehud/wiki/TARGETID)
 * [PLAYER MODEL](https://github.com/Hypnootize/m0rehud/wiki/PLAYER-MODEL)
+* [SCOREBOARD](https://github.com/Hypnootize/m0rehud/wiki/SCOREBOARD)
 * [HUD CROSSHAIRS](https://github.com/Hypnootize/m0rehud/wiki/HUD-CROSSHAIRS)
 * [SNIPER SCOPE](https://github.com/Hypnootize/m0rehud/wiki/SNIPER-SCOPE)
 * [SPEEDOMETER](https://github.com/Hypnootize/m0rehud/wiki/SPEEDOMETER)
