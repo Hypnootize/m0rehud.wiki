@@ -1,3 +1,4 @@
+# HOW TO USE CUSTOM BACKGROUND IMAGES
 If you wish to change the default background with a custom one here are the main needed steps:
 
 * Convert the image you want to use as background into a .vtf (if you don't know how to do this checkout this quick [GUIDE](https://steamcommunity.com/sharedfiles/filedetails/?id=626439672))
@@ -29,3 +30,5 @@ Now in order to make your background show up 100% of the time you will need to a
 ```
 
 You should now be able to see the new background in the main menu!
+
+# HOW TO EDIT THE MAIN MENU BUTTONS
