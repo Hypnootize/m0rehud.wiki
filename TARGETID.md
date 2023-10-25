@@ -7,7 +7,7 @@ Last you can now choose to display the medigun name as a normal name or as an ic
 
 The icon will change depending on the medigun name, that's why if a medigun is renamed the icon will not be displayed, this is not a huge problem as even with a full name you wouldn't be able to tell the type of medigun when renamed.
 
-Note: The stock medigun for whatever reason doesn't feature a name inside tf_english.res therefore no icon will be displayed when it's equipped.
+Note: The stock medigun for whatever reason doesn't feature a name inside `tf_english.res` therefore no icon will be displayed when it's equipped.
 
 ## Increasing The TargetID Uber Size
 Outside of all the already present customizations regarding the TargetIDs, one edit that is often discussed is the ubercharge percentage size, this is something that hasn't been implemented in the customization menu yet, so if you wish to tweak the size of this element you will need to follow three steps:
