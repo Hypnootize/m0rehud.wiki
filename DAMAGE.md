@@ -56,19 +56,28 @@ The damage indicators are displayed when damage is taken from an enemy, the can 
 
 If you wish to manually resize them it can be done from `m0rehud/Scripts/Layouts/Layout_m0re.res` > `"HudDamageIndicator"`
 Here is quick run down on what each setting does:
-```
-"StartRadius" Initial position where the indicator is displayed, the lower the value to closer to the crosshair it will be
-"EndRadius" Final position where the indicator is displayed, the lower the value to closer to the crosshair it will be
-"MinimumWidth" Smaller possible width of the indicator, this will be used when minimum damage is taken
-"MaximumWidth" Biggest possible width of the indicator, this will be used when maximum damage is taken
-"MinimumHeight" Smaller possible height of the indicator, this will be used when minimum damage is taken
-"MaximumHeight" Biggest possible height of the indicator, this will be used when maximum damage is taken
-"MinimumTime" Shortest possible time the indicator will stay on screen, this will be used when minimum damage is taken
-"MaximumTime" Longest possible time the indicator will stay on screen, this will be used when maximum damage is taken
-"MaximumDamage" The amount of damage needed to display the largest possible indicator
-"TravelTime" The time it takes the indicator to travel from "StartRadius" to "EndRadius"
-"FadeOutPercentage" Time on screen
-```
+
+`"StartRadius"` Initial position where the indicator is displayed, the lower the value to closer to the crosshair it will be
+
+`"EndRadius"` Final position where the indicator is displayed, the lower the value to closer to the crosshair it will be
+
+`"MinimumWidth"` Smaller possible width of the indicator, this will be used when minimum damage is taken
+
+`"MaximumWidth"` Biggest possible width of the indicator, this will be used when maximum damage is taken
+
+`"MinimumHeight"` Smaller possible height of the indicator, this will be used when minimum damage is taken
+
+`"MaximumHeight"` Biggest possible height of the indicator, this will be used when maximum damage is taken
+
+`"MinimumTime"` Shortest possible time the indicator will stay on screen, this will be used when minimum damage is taken
+
+`"MaximumTime"` Longest possible time the indicator will stay on screen, this will be used when maximum damage is taken
+
+`"MaximumDamage"` The amount of damage needed to display the largest possible indicator
+
+`"TravelTime"` The time it takes the indicator to travel from "StartRadius" to "EndRadius"
+
+`"FadeOutPercentage"` Time on screen
 
 ## HEALING NUMBERS
 
