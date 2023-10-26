@@ -1,11 +1,27 @@
-The HUD features different color presets that can be applied from the customization menu, the chosen theme color will be applied in every area where the HUD features an accent color such as menu buttons, health buffs, full ubercharge and more!
+![](https://i.imgur.com/JSeY0gt.png)
 
-In the menu you can choose to apply the colors to either the shadows or the numbers directly. Here is an example of both with the blue theme:
+The HUD features different color presets that can be applied from the customization menu, you can choose to either apply a custom theme or manually fine tune each color.
 
-![](https://i.imgur.com/dFzuzU1.png)
+**NOTE: All color changes, `Damage` preset excluded, require a game restart**
 
-In the chance that the color you are looking for isn't part of the presets, you can opt to edit the colors manually.
+## THEMES & MANUAL COLOR SELECTION
 
-First make sure to type in console `theme_reset`, once the theme is reset you want to navigate to `resource/scheme/colors_scheme.res`, in this file you will find a [set of color aliases](https://github.com/Hypnootize/m0rehud/blob/master/resource/scheme/colors_scheme.res#L5-L74), representing most HUD elements, which can be modified at your pleasure by editing the `R(Red) G(Green) B(Blu) A(Alpha)` code attached to each color name!
+When a theme is selected the HUD will automatically apply the selected theme color to certain HUD elements: `Health Buff`, `Full Ubercharge` and `Menu Accents`
 
-**Note: Any change made inside `colors_scheme.res` will require a game restart to take effect!**
+If you wish to change some aspect of the theme you can then manually fine tune the color by using the preset color pickers under each HUD element.
+
+Here is a quick showcase of the colors:
+
+![](https://i.imgur.com/1hU76JB.png)
+
+## AREA OF APPLICATION
+
+You can choose to apply the selected colors to the HUD shadows or directly to the numbers, here is a showcase of both:
+
+![](https://i.imgur.com/57LUeX4.png)
+
+## EDITING COLORS FROM THE .RES FILE
+
+In the chance that the color you are looking for isn't part of the presets, you can opt to edit the colors directly from `m0rehud/resource/scheme/colors_scheme.res`, in this file you can find a long list of color aliases which can be modified at your pleasure by editing the `R(Red) G(Green) B(Blu) A(Alpha)` code attached to each color name!
+
+NOTE: The colors that were previously applied from the menu will have priority over this file, however this is only true for [this part](https://github.com/Hypnootize/m0rehud/blob/m0re-7.1-dev/resource/scheme/colors_scheme.res#L5-L67) of the file, any edit made to these colors won't be shown unless the previously applied colors are reset. To reset the colors the `m0_colors_reset` alias can be run in console.
