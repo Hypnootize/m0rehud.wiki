@@ -48,6 +48,28 @@ When enabled the color of the static damage numbers can be changed from it's ded
 
 ![](https://i.imgur.com/SFlKNQO.png)
 
+## DAMAGE INDICATORS
+
+![](https://i.imgur.com/bTAqMaL.png)
+
+The damage indicators are displayed when damage is taken from an enemy, the can be edited in style and size, you can choose to make the bigger, smaller and turn them off entirely from the customizations menu.
+
+If you wish to manually resize them it can be done from `m0rehud/Scripts/Layouts/Layout_m0re.res` > `"HudDamageIndicator"`
+Here is quick run down on what each setting does:
+```
+"StartRadius" Initial position where the indicator is displayed, the lower the value to closer to the crosshair it will be
+"EndRadius" Final position where the indicator is displayed, the lower the value to closer to the crosshair it will be
+"MinimumWidth" Smaller possible width of the indicator, this will be used when minimum damage is taken
+"MaximumWidth" Biggest possible width of the indicator, this will be used when maximum damage is taken
+"MinimumHeight" Smaller possible height of the indicator, this will be used when minimum damage is taken
+"MaximumHeight" Biggest possible height of the indicator, this will be used when maximum damage is taken
+"MinimumTime" Shortest possible time the indicator will stay on screen, this will be used when minimum damage is taken
+"MaximumTime" Longest possible time the indicator will stay on screen, this will be used when maximum damage is taken
+"MaximumDamage" The amount of damage needed to display the largest possible indicator
+"TravelTime" The time it takes the indicator to travel from "StartRadius" to "EndRadius"
+"FadeOutPercentage" Time on screen
+```
+
 ## HEALING NUMBERS
 
 ![](https://i.imgur.com/xrhRwhp.png)
