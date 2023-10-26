@@ -20,5 +20,6 @@ If you are looking for more information about the featured customizations, you c
 * [SPEEDOMETER](https://github.com/Hypnootize/m0rehud/wiki/SPEEDOMETER)
 * [TRANSPARENT VIEWMODELS](https://github.com/Hypnootize/m0rehud/wiki/TRANSPARENT-VIEWMODELS)
 * [CHAT](https://github.com/Hypnootize/m0rehud/wiki/CHAT)
-* [LOADING SCREEN](https://github.com/Hypnootize/m0rehud/wiki/LOADING-SCREEN)
 * [MAIN MENU](https://github.com/Hypnootize/m0rehud/wiki/MAIN-MENU)
+* [LOADING SCREEN](https://github.com/Hypnootize/m0rehud/wiki/LOADING-SCREEN)
+* [CUSTOM BACKGROUNDS](https://github.com/Hypnootize/m0rehud/wiki/CUSTOM-BACKGROUNDS)
