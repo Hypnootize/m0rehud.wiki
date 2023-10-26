@@ -14,7 +14,7 @@ Notes:
 - Regarding the health, `"PlayerStatusHealthBonusImage"` is the only element where, sadly, the anchor is not able to move for different reasons, therefore some manual repositioning will be needed!
 
 ## LOW HEALTH WARNING
-This is controlled by `Resource/UI/HudPlayerHealth_Base.res` > `"HealthDeathWarning"`. 
+This can be adjusted from the customzations menu or by editing `Resource/UI/HudPlayerHealth_Base.res` > `"HealthDeathWarning"`. 
 
 By default TF2 sets the low health warning to `"0.49"` meaning it will start displaying the low health animation once half of the total health is lost. 
 
