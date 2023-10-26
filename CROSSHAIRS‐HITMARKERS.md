@@ -1,6 +1,6 @@
 # CROSSHAIRS
 
-![](https://i.imgur.com/KVfpDCT.png)
+![](https://i.imgur.com/HKEOyT0.png)
 
 HUD Crosshairs can be enabled and edited directly from m0rehud's Customizations Menu, here the size, style, color and flashing can be adjusted, however there are some extra features not yet implemented in the menu:
 
