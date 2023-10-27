@@ -1,10 +1,22 @@
+# HOW TO CONVERT IMAGES INTO .VTF FILES
+
+TF2 requires textures to be `.VTF` files in order for the game to read and use them, to convert your image:
+
+- [Download VTF Edit](https://gamebanana.com/tools/10059)
+- Click on `File` > `Import`, or `CTRL + I`
+- You can keep most settings default:
+
+![](https://i.imgur.com/O1g3YqE.png)
+
+- Once the image is imported click on `File` > `Save As` to save your image as `.VTF`
+
 # MAIN MENU BACKGROUND
 
 ![](https://i.imgur.com/NcDLsNS.png)
 
 If you wish to change the default background with a custom one here are the main needed steps:
 
-* Convert the image you want to use as background into a `.VTF` (if you don't know how to do this check out this quick [GUIDE](https://steamcommunity.com/sharedfiles/filedetails/?id=626439672))
+* Convert the image you want to use as background into a `.VTF`, like explained above
 * Make two copies of the `.VTF` and call them `background_upward` and `background_upward_widescreen`
 * Navigate to the `m0rehud/materials` folder and inside it create a new one called `console`
 * Paste your `background_upward` and `background_upward_widescreen` vtfs inside the `console` folder
@@ -40,7 +52,7 @@ You should now be able to see the new background in the main menu!
 
 The loading screen is located in `m0rehud/Resource/UI/StatSummary.res`, this file is pre setup the enable users to easily swap the background but it will still require a couple of manual steps:
 
-- First convert the image you wish to use as background to a `.VTF` file, here is a [quick guide](https://steamcommunity.com/sharedfiles/filedetails/?id=626439672) on how to achieve that
+- First convert the image you wish to use as background to a `.VTF` file like explained above
 - Once you have the `.VTF` file of your image make sure to call it `loading_bg` and place it inside `m0rehud\Materials\VGUI\Replay\Thumbnails\Menu`
 - Last open `m0rehud/Resource/UI/StatSummary.res` look for `"CustomBackground"` and set the `"visible"` value to `"1"`
 
