@@ -4,7 +4,7 @@
 
 The loading screen is located in `m0rehud/Resource/UI/StatSummary.res`, this file is pre setup the enable users to easily swap the background but it will still require a couple of manual steps:
 
-- First convert the image you wish to use as background to a `.VTF` file, here is a [quick guide](https://steamcommunity.com/sharedfiles/filedetails/?id=626439672) on how to achieve that
+- First convert the image you wish to use as background to a `.VTF` file, here is a [quick guide](https://github.com/Hypnootize/m0rehud/wiki/CUSTOM-BACKGROUNDS#how-to-convert-images-into-vtf-files) on how to achieve that
 - Once you have the `.VTF` file of your image make sure to call it `loading_bg` and place it inside `m0rehud\Materials\VGUI\Replay\Thumbnails\Menu`
 - Last open `m0rehud/Resource/UI/StatSummary.res` look for `"CustomBackground"` and set the `"visible"` value to `"1"`
 
