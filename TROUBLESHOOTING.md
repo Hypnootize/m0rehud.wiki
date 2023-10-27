@@ -29,7 +29,6 @@ To get around that simply add these two lines to your `autoexec.cfg`
 
 ```
 exec m0re_customizations.cfg
-exec m0re_crosshairs.cfg
 ```
 
 ## OTHER PROBLEMS
