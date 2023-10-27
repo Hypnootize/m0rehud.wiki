@@ -1,11 +1,11 @@
-# HOW TO USE CUSTOM BACKGROUND IMAGES
+# MAIN MENU BACKGROUND
 
 ![](https://i.imgur.com/NcDLsNS.png)
 
 If you wish to change the default background with a custom one here are the main needed steps:
 
-* Convert the image you want to use as background into a .vtf (if you don't know how to do this checkout this quick [GUIDE](https://steamcommunity.com/sharedfiles/filedetails/?id=626439672))
-* Make two copies of the .vtf and call them `background_upward` and `background_upward_widescreen`
+* Convert the image you want to use as background into a `.VTF` (if you don't know how to do this check out this quick [GUIDE](https://steamcommunity.com/sharedfiles/filedetails/?id=626439672))
+* Make two copies of the `.VTF` and call them `background_upward` and `background_upward_widescreen`
 * Navigate to the `m0rehud/materials` folder and inside it create a new one called `console`
 * Paste your `background_upward` and `background_upward_widescreen` vtfs inside the `console` folder
 
