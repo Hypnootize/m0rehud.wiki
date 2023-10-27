@@ -104,7 +104,7 @@ Inside `GameMenu.res` it's where things like the button `"command"`, `"label"` a
 
 `"label"`: This is the text that will be displayed by the button
 
-`"command": This is the action the button will exec once clicked
+`"command"`: This is the action the button will exec once clicked
 
 `"tooltip"`: Can be used to add a button explanation, it will show a panel with inside the explanation whenever the button is hovered by the user
 
