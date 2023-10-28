@@ -1,4 +1,4 @@
-![](https://i.imgur.com/EGiU9aO.png)
+![](https://i.imgur.com/pxWoW65.png)
 
 With the introduction of m0rehud 7.0 all customizations can be directly managed from the HUD Customizations Menu, making them quick and easy to apply. The menu can be opened by clicking `HUD OPTIONS` in the main menu, inside the menu you can find a vast list of HUD customization that can be applied by simply clicking on the preview and then pressing the `RELOAD TO APPLY CHANGES` button!
 
