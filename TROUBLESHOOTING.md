@@ -28,7 +28,7 @@ If the game fails to apply the chosen settings inside the customization menu, or
 To get around that simply add these two lines to your `autoexec.cfg`
 
 ```
-exec m0re_customizations.cfg
+exec m0re_customization.cfg
 ```
 
 ## OTHER PROBLEMS
