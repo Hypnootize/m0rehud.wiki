@@ -52,7 +52,7 @@ When enabled the color of the static damage numbers can be changed from it's ded
 
 ![](https://i.imgur.com/bTAqMaL.png)
 
-The damage indicators are displayed when damage is taken from an enemy, the can be edited in style and size, you can choose to make the bigger, smaller and turn them off entirely from the customizations menu.
+The damage indicators are displayed when damage is taken from an enemy and they can be edited in style and size, you can choose to make the bigger, smaller and turn them off entirely from the customizations menu.
 
 If you wish to manually resize them it can be done from `m0rehud/Scripts/Layouts/Layout_m0re.res` > `"HudDamageIndicator"`
 Here is quick run down on what each setting does:
