@@ -6,7 +6,7 @@ With the introduction of m0rehud 7.0 all customizations can be directly managed 
 
 If you wish to learn more on how this customization method works check out the [Basefile Script Integration](https://github.com/JarateKing/TF2-Hud-Reference/blob/master/1-APPENDIX/BasefileScriptIntegration.md) guide by JarateKing. As always feel free to make suggestion on new customizations and improvements!
 
-If you are looking for more information about the featured customizations, you can brows the following pages:
+If you are looking for more information about the featured customizations, you can browse the following pages:
 * [ASPECT RATIO](https://github.com/Hypnootize/m0rehud/wiki/ASPECT-RATIO)
 * [COLORS](https://github.com/Hypnootize/m0rehud/wiki/COLORS)
 * [FONTS](https://github.com/Hypnootize/m0rehud/wiki/FONTS)
