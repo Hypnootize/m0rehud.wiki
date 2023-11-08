@@ -25,11 +25,18 @@ Quick list of issues and solutions to the most common problems during HUD instal
 
 If the game fails to apply the chosen settings inside the customization menu, or for example the resolution menu doesn't go away after clicking continue, then it's likely that your custom folder features another MOD that makes also use of the `valve.rc` file
 
-To get around that simply add these two lines to your `autoexec.cfg`
+To get around that simply add this line to your `autoexec.cfg`
 
 ```
 exec m0re_customization.cfg
 ```
+### LINUX
+
+The customization system, as it is currently setup, doesn't seem to be working on Linux. 
+
+If you are using m0rehud on Linux make sure to download the dedicated version in the [LINUX BRANCH](https://github.com/Hypnootize/m0rehud/tree/Linux), when installing this version make sure the HUD folder is called `m0rehud`!
+
+This version is still under testing so if you find any problems please report them [here](https://github.com/Hypnootize/m0rehud/issues/40)
 
 ## OTHER PROBLEMS
 
