@@ -4,7 +4,7 @@ TF2 requires textures to be `.VTF` files in order for the game to read and use t
 
 - [Download VTF Edit](https://gamebanana.com/tools/10059)
 - Click on `File` > `Import`, or `CTRL + I`
-- You can keep most settings default but make sure to set the version to `7.0`:
+- You can keep most settings default, but make sure to set the version to `7.0` under the advanced tab:
 
 ![](https://i.imgur.com/zGDtR5U.png)
 
