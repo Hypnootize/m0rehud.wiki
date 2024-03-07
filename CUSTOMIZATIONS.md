@@ -1,4 +1,4 @@
-![](https://i.imgur.com/pxWoW65.png)
+![customizations](https://github.com/Hypnootize/m0rehud/assets/19785551/693f3dd8-50e9-465f-bf03-570fea24de36)
 
 With the introduction of m0rehud 7.0 all customizations can be directly managed from the HUD Customizations Menu, making them quick and easy to apply. The menu can be opened by clicking `HUD OPTIONS` in the main menu, inside the menu you can find a vast list of HUD customization that can be applied by simply clicking on the preview and then pressing the `RELOAD TO APPLY CHANGES` button!
 
