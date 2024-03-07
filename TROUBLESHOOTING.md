@@ -32,11 +32,11 @@ exec m0re_customization.cfg
 ```
 ### LINUX
 
-The customization system, as it is currently setup, doesn't seem to be working on Linux. 
+If you are using m0rehud on Linux make sure to download the dedicated version in the [LINUX BRANCH](https://github.com/Hypnootize/m0rehud/tree/linux), when installing the HUD make sure to keep the original folder name: `m0rehud-linux` or the customization panel will not work!
 
-If you are using m0rehud on Linux make sure to download the dedicated version in the [LINUX BRANCH](https://github.com/Hypnootize/m0rehud/tree/Linux), when installing this version make sure the HUD folder is called `m0rehud`!
+This version doesn't have any significant variation from it's windows counter part, it only tweaks certain file paths to make sure Linux is able to use them properly.
 
-This version is still under testing so if you find any problems please report them [here](https://github.com/Hypnootize/m0rehud/issues/40)
+This version is still under testing so if you find any problems feel free to open an issue about it!
 
 ## OTHER PROBLEMS
 
