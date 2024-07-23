@@ -16,7 +16,5 @@ If the HUD is installed correctly your custom folder should look something like 
 
 ![](https://i.imgur.com/kypCqhn.png)
 
-The first time TF2 is launched after installing the HUD you will be presented with a one time message asking you to choose your game resolution. If the game fails to apply the chosen settings make sure to check the troubleshooting steps!
-
 ## INSTALLATION TROUBLESHOOT
 If you ran into any problem while installing the HUD, or using the customizations menu, check out the [TROUBLESHOOT](https://github.com/Hypnootize/m0rehud/wiki/Troubleshoot) section to see the fixes for the most common problems!
