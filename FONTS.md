@@ -4,7 +4,8 @@ m0rehud features many alternative fonts gathered from the most popular TF2 HUDs,
 
 Each showcased font can be enabled from the HUD's customizations menu, a game restart will be needed each time a font change is made!
 
-**Note: the HUD is built around `Surface Medium` therefore any alternative font might come with some slight miss-alignments**
+> [!WARNING]
+> The HUD is built around `Surface Medium` therefore any alternative font might come with some slight miss-alignments
 
 ## Adding Custom Fonts
 If the font you are looking to use is not featured in the pre-installed fonts then you can opt to manually add it! This will require two main steps:
