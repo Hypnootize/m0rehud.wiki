@@ -10,7 +10,9 @@ You can find a download here for the [LATEST VERSION](https://github.com/Hypnoot
 ## EXTRACTING AND INSTALLING THE HUD
 The HUD archive `m0rehud-master.zip` can be extracted with any extraction software such as [7Zip](https://www.7-zip.org/download.html) or [WinRar](https://www.win-rar.com) Once the HUD is extracted we should have our `m0rehud-master` folder ready to install.
 
-Now open Steam and right click on `TF2 > Properties > Installed Files > Browse` then open `tf > custom` (if the `custom` folder is missing you can simply create one), and paste the `m0rehud-master` folder inside
+Now open Steam and right click on `TF2 > Properties > Installed Files > Browse` then open `tf > custom` (if the `custom` folder is missing you can simply create one), and paste the `m0rehud-master` folder inside.
+
+Last rename the folder from `m0rehud-master` to just `m0rehud` in order to enabled all it's functionalities
 
 If the HUD is installed correctly your custom folder should look something like this:
 
