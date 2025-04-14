@@ -1,8 +1,9 @@
-![](https://i.imgur.com/JSeY0gt.png)
+![m0re_colors](https://github.com/user-attachments/assets/501f399b-f049-4e23-91fe-ea866b040fcb)
 
 The HUD features different color presets that can be applied from the customization menu, you can choose to either apply a custom theme or manually fine tune each color.
 
-**NOTE: All color changes, `Damage` preset excluded, require a game restart**
+> [!NOTE]
+> All color changes, `Damage` preset excluded, require a game restart
 
 ## THEMES & MANUAL COLOR SELECTION
 
@@ -12,13 +13,13 @@ If you wish to change some aspect of the theme you can then manually fine tune t
 
 Here is a quick showcase of the colors:
 
-![](https://i.imgur.com/1hU76JB.png)
+![](https://github.com/user-attachments/assets/b29112d5-8300-4b26-babd-a78806f3ecf6)
 
 ## AREA OF APPLICATION
 
 You can choose to apply the selected colors to the HUD shadows or directly to the numbers, here is a showcase of both:
 
-![](https://i.imgur.com/57LUeX4.png)
+![](https://github.com/user-attachments/assets/7cca85d6-90c1-4739-be60-a7b1a6fc9c8f)
 
 ## EDITING COLORS FROM THE .RES FILE
 
