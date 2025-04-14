@@ -23,10 +23,12 @@ You can choose to apply the selected colors to the HUD shadows or directly to th
 
 ## MENU COLORS
 
+Menu Themes are also available, the theme colors will be applied to the main menu and every sub menu such as backpack, loadouts and more!
 ![m0re_menu_themes](https://github.com/user-attachments/assets/ae238f23-2ada-436e-a1fa-c15e56df177e)
 
 ## EDITING COLORS FROM THE .RES FILE
 
 In the chance that the color you are looking for isn't part of the presets, you can opt to edit the colors directly from `m0rehud/resource/scheme/colors_scheme.res`, in this file you can find a long list of color aliases which can be modified at your pleasure by editing the `R(Red) G(Green) B(Blu) A(Alpha)` code attached to each color name!
 
-NOTE: The colors that were previously applied from the menu will have priority over this file, however this is only true for [this part](https://github.com/Hypnootize/m0rehud/blob/master/resource/scheme/colors_scheme.res#L5-L67) of the file, any edit made to these colors won't be shown unless the previously applied colors are reset. To reset the colors the `m0_colors_reset` alias can be run in console.
+> [!WARNING] 
+> The colors that were previously applied from the menu will have priority over this file, however this is only true for [this part](https://github.com/Hypnootize/m0rehud/blob/master/resource/scheme/colors_scheme.res#L5-L67) of the file, any edit made to these colors won't be shown unless the previously applied colors are reset. To reset the colors run this command in the TF2 console: `m0_colors_reset; m0_menu_theme_clear`
