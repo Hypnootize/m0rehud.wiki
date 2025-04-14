@@ -21,6 +21,10 @@ You can choose to apply the selected colors to the HUD shadows or directly to th
 
 ![](https://github.com/user-attachments/assets/7cca85d6-90c1-4739-be60-a7b1a6fc9c8f)
 
+## MENU COLORS
+
+![m0re_menu_themes](https://github.com/user-attachments/assets/ae238f23-2ada-436e-a1fa-c15e56df177e)
+
 ## EDITING COLORS FROM THE .RES FILE
 
 In the chance that the color you are looking for isn't part of the presets, you can opt to edit the colors directly from `m0rehud/resource/scheme/colors_scheme.res`, in this file you can find a long list of color aliases which can be modified at your pleasure by editing the `R(Red) G(Green) B(Blu) A(Alpha)` code attached to each color name!
