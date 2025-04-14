@@ -11,7 +11,6 @@
 * [PLAYER MODEL](https://github.com/Hypnootize/m0rehud/wiki/PLAYER-MODEL)
 * [SCOREBOARD](https://github.com/Hypnootize/m0rehud/wiki/SCOREBOARD)
 * [CROSSHAIRS & HITMARKERS](https://github.com/Hypnootize/m0rehud/wiki/CROSSHAIRS%E2%80%90HITMARKERS)
-* [SNIPER SCOPE](https://github.com/Hypnootize/m0rehud/wiki/SNIPER-SCOPE)
 * [SPEEDOMETER](https://github.com/Hypnootize/m0rehud/wiki/SPEEDOMETER)
 * [TRANSPARENT VIEWMODELS](https://github.com/Hypnootize/m0rehud/wiki/TRANSPARENT-VIEWMODELS)
 * [CHAT](https://github.com/Hypnootize/m0rehud/wiki/CHAT)
