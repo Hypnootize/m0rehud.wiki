@@ -4,13 +4,13 @@ For floating damage is intended the damage numbers that appear above the enemy h
 
 ### Floating Damage Style
 
-![](https://i.imgur.com/LNUwLJ7.png)
+![damage](https://github.com/user-attachments/assets/3f41e7c8-6278-4bcd-ab24-d432eb20bcbb)
 
 All the shown styles can be applied directly in the customization menu, as of now m0rehud offers some different damage numbers styles including three different sizes and the possibility to remove the `-` sign for a cleaner look! .
 
 ### Floating Damage Color
 
-![](https://i.imgur.com/RS0YXGg.png)
+![damage](https://github.com/user-attachments/assets/79cbb3e1-640c-43f8-9d65-d85906ba1dbd)
 
 m0rehud features 19 different present colors for damage numbers, you can choose the wanted color from the customization menu. If the color shade you are looking for isn't present in the menu you can choose to manually edit the color by using the following commands in console:
 
@@ -34,19 +34,19 @@ for example `hud_combattext_red 255; hud_combattext_green 255; hud_combattext_bl
 
 ### Floating Damage Transparency
 
-![](https://i.imgur.com/xt6luxt.png)
+![a](https://github.com/user-attachments/assets/a035e594-dfc2-4ac3-9495-9c91dc08c721)
 
 In the customization menu under the `DAMAGE` section it's also possible to adjust the damage transparency, it's possible to choose between a fully solid and a more transparent preset. However the value can also be edited manually inside `Resource/UI/Customizations/Damage/HudDamageAccount_Transparent.res` it can go from `"255"` being fully solid to `"0"` fully transparent.
 
 ## STATIC DAMAGE NUMBERS
 
-![](https://i.imgur.com/Fhxb0fI.png)
+![last_damage](https://github.com/user-attachments/assets/8b59569b-631c-462a-a664-5624e36a5a7d)
 
 Also known as Last Damage Done, is an extra display of the damage done that can be used along side the floating numbers. As shown in the picture, a couple of different styles can be selected which will display the damage above the health, ammo, or in the center of the screen.
 
 When enabled the color of the static damage numbers can be changed from it's dedicated area under the color customization section
 
-![](https://i.imgur.com/SFlKNQO.png)
+![last_damage_d](https://github.com/user-attachments/assets/5b69e8ea-8480-4507-95ca-389c78a5e736)
 
 ## DAMAGE INDICATORS
 
