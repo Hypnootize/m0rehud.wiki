@@ -3,7 +3,6 @@
 * [TROUBLESHOOT](https://github.com/Hypnootize/m0rehud/wiki/TROUBLESHOOTING)
 
 ## ✏ [CUSTOMIZATION](https://github.com/Hypnootize/m0rehud/wiki/CUSTOMIZATIONS)
-* [ASPECT RATIO](https://github.com/Hypnootize/m0rehud/wiki/ASPECT-RATIO)
 * [COLORS](https://github.com/Hypnootize/m0rehud/wiki/COLORS)
 * [FONTS](https://github.com/Hypnootize/m0rehud/wiki/FONTS)
 * [HEALTH, AMMO, UBER](https://github.com/Hypnootize/m0rehud/wiki/HEALTH%E2%80%90AMMO%E2%80%90UBER)
