@@ -46,6 +46,9 @@ Now in order to make your background show up 100% of the time you will need to a
 
 You should now be able to see the new background in the main menu!
 
+> [!WARNING]
+> When applying custom backgrounds make sure the `Main Menu Background Style` is set to `DEFAULT` inside the under the colors section in the HUD Options menu!
+
 # LOADING SCREEN BACKGROUND
 
 ![](https://i.imgur.com/igyBHZP.png)
