@@ -3,7 +3,7 @@ Quick list of issues and solutions to the most common problems during HUD instal
 ## INSTALLATION
 * **The HUD still shows as default after the installation:**
 
-   - Make sure you move the HUD folder to the correct path `C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\custom\m0rehud-master` and inside the `m0rehud-master` you want to have:
+   - Make sure you move the HUD folder to the correct path `C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\custom\m0rehud` and inside the `m0rehud` you want to have:
 
      - `cfg`
      - `materials`
