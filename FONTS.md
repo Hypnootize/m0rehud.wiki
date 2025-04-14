@@ -1,6 +1,6 @@
 m0rehud features many alternative fonts gathered from the most popular TF2 HUDs, here is a showcase of all preinstalled fonts:
 
-![m0rehud custom fonts](https://github.com/Hypnootize/m0rehud/assets/19785551/234148e9-b49a-40e5-a9e9-b5a2972e0b66)
+![m0re_optionalfonts](https://github.com/user-attachments/assets/add1d59c-0b2e-4113-8294-a23fd17afc56)
 
 Each showcased font can be enabled from the HUD's customizations menu, a game restart will be needed each time a font change is made!
 
