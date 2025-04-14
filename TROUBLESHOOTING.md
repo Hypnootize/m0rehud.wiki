@@ -23,7 +23,7 @@ Quick list of issues and solutions to the most common problems during HUD instal
 
 ## CUSTOMIZATIONS AND RESOLUTION MENU
 
-If the game fails to apply the chosen settings inside the customization menu, or for example the resolution menu doesn't go away after clicking continue, then it's likely that your custom folder features another MOD that makes also use of the `valve.rc` file
+If the game fails to apply the chosen settings inside the customization menu, then it's likely that your custom folder features another MOD that makes also use of the `valve.rc` file
 
 To get around that simply add this line to your `autoexec.cfg`
 
