@@ -30,7 +30,8 @@ In my case, with `roboto` it will looks like this:
 }
 ```
 
-_As an extra step you can chose to rename the file to feature your font name instead, for example `font_roboto.res` instead of `font_custom.res`, again, this is not a needed step but it will keep everything cleaner if more fonts were to be added in the future!_
+> [!NOTE]
+> As an extra step you can chose to rename the file to feature your font name instead, for example `font_roboto.res` instead of `font_custom.res`, again, this is not a needed step but it will keep everything cleaner if more fonts were to be added in the future!
 
 ### 2) Set the font as active:
 
