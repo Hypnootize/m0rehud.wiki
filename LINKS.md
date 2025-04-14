@@ -1,5 +1,5 @@
 * [DOWNLOAD](https://github.com/Hypnootize/m0rehud/archive/master.zip)
-* [SCREENSHOTS](https://imgur.com/a/sxOyM)
+* [SCREENSHOTS](https://github.com/Hypnootize/m0rehud/blob/screenshots/showcase.md)
 * [COMFIG HUDS](https://comfig.app/huds/page/m0rehud)
 * [TF2HUDS](https://tf2huds.dev/hud/m0rehud)
 * [TEAMFORTRESS.TV](https://www.teamfortress.tv/34115/m0re-hud)
