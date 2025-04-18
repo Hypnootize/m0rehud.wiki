@@ -1,6 +1,6 @@
 Quick list of issues and solutions to the most common problems during HUD installation and usage.
 
-## INSTALLATION
+# INSTALLATION
 * **The HUD still shows as default after the installation:**
 
    - Make sure you move the HUD folder to the correct path `C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\custom\m0rehud` and inside the `m0rehud` you want to have:
@@ -21,7 +21,7 @@ Quick list of issues and solutions to the most common problems during HUD instal
   - Make sure you don't have multiple HUDs inside the custom folder.
   - If no other HUD is present then it might be caused by another MOD inside custom using the same files featured inside the HUD.
 
-## CUSTOMIZATIONS MENU
+# CUSTOMIZATIONS MENU
 
 Inside the customization menu if the game fails to apply the chosen settings or even load the selected category, then it's likely that your custom folder features another MOD that makes also use of the `valve.rc` file
 
@@ -36,7 +36,7 @@ The current m0rehud version should work on Linux without any user intervention, 
 
 If anyone feels like having a go at testing and adapting the surface and icon fonts to Linux it would be greatly appreciated!
 
-## OTHER PROBLEMS
+# OTHER PROBLEMS
 
 ### STRANGE MUMBLE OVERLAY LOOK
 
