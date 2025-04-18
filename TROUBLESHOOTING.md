@@ -21,9 +21,9 @@ Quick list of issues and solutions to the most common problems during HUD instal
   - Make sure you don't have multiple HUDs inside the custom folder.
   - If no other HUD is present then it might be caused by another MOD inside custom using the same files featured inside the HUD.
 
-## CUSTOMIZATIONS AND RESOLUTION MENU
+## CUSTOMIZATIONS MENU
 
-If the game fails to apply the chosen settings inside the customization menu, then it's likely that your custom folder features another MOD that makes also use of the `valve.rc` file
+Inside the customization menu if the game fails to apply the chosen settings or even load the selected category, then it's likely that your custom folder features another MOD that makes also use of the `valve.rc` file
 
 To get around that simply add this line to your `autoexec.cfg`
 
